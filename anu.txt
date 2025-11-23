@@ -1,0 +1,22 @@
+fingoal/
+│── index.php
+│── login.php
+│── register.php
+│
+├── dashboard.php
+├── target.php
+├── cashflow.php
+├── reminder.php
+├── settings.php
+│
+├── complain_new.php
+├── complain_list.php
+├── complain_detail.php
+│
+├── admin/
+│     ├── dashboard.php
+│     ├── users.php
+│     ├── complain_list.php
+│     ├── complain_detail.php
+│
+└── koneksi.php  (koneksi database)
